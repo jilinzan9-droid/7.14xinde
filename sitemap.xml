@@ -1523,7 +1523,7 @@
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/news/company-news/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/company-news/" />
     <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/company-news/" />
   </url>
@@ -1535,7 +1535,7 @@
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/news/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/" />
     <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/" />
   </url>
@@ -3672,5 +3672,23 @@
   <url>
     <loc>https://www.pratt-oil.com/en/products/f1300-mud-pump-spare-parts/</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/hydraulic-power-tongs-equipment-supply/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/hydraulic-power-tongs-equipment-supply/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/hydraulic-power-tongs-equipment-supply/" />
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/hydraulic-power-tong-jaws-dies-parts/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/hydraulic-power-tong-jaws-dies-parts/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/hydraulic-power-tong-jaws-dies-parts/" />
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/hydraulic-power-tong-hydraulic-drive-spare-parts/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/hydraulic-power-tong-hydraulic-drive-spare-parts/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/hydraulic-power-tong-hydraulic-drive-spare-parts/" />
   </url>
 </urlset>

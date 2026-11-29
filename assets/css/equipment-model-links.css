@@ -1,0 +1,23 @@
+html[lang="en"] body :is(#products,#featured-products) .product-card > p.equipment-model-links {
+  display:block;
+  flex:0 0 auto;
+  width:auto;
+  height:auto;
+  margin:0;
+  padding:0 16px 16px;
+  color:#52636e;
+  font-size:14px;
+  line-height:1.65;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+html[lang="en"] body :is(#products,#featured-products) .equipment-model-links a {
+  display:inline;
+  color:#1267d6;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+html[lang="en"] body :is(#products,#featured-products) .equipment-model-links a:hover,
+html[lang="en"] body :is(#products,#featured-products) .equipment-model-links a:focus-visible {
+  color:#0d4fa8;
+}

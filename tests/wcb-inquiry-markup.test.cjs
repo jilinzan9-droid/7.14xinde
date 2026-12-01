@@ -37,17 +37,18 @@ const readySource = fs.readFileSync(path.join(root, 'assets/js/wcb-inquiry-ready
 for (const bound of [false, true]) {
   const fields = {disabled: true}, button = {disabled: true}, listeners = [];
   const form = {
+    dataset: bound ? {inquiryBound: 'true'} : {},
     querySelector: selector => selector === '[data-wcb-inquiry-fields]' ? fields : button,
     addEventListener: (type, listener) => { if (type === 'submit') listeners.push(listener); }
   };
   vm.runInNewContext(readySource, {
-    window: bound ? {openWhatsAppInquiry() {}} : {},
+    window: {openWhatsAppInquiry() {}},
     document: {readyState: 'complete', querySelectorAll: () => [form]}
   });
-  check(`Ready helper ${bound ? 'with' : 'without'} shared handler: correct enabled state`, fields.disabled === !bound && button.disabled === !bound);
+  check(`Ready helper ${bound ? 'with' : 'without'} bound form: correct enabled state`, fields.disabled === !bound && button.disabled === !bound);
   let prevented = false;
   listeners.forEach(listener => listener({preventDefault() { prevented = true; }}));
-  check(`Ready helper ${bound ? 'with' : 'without'} shared handler: never GET-submits private fields`, prevented);
+  check(`Ready helper ${bound ? 'with' : 'without'} bound form: never GET-submits private fields`, prevented);
 }
 
 const drafts = [];

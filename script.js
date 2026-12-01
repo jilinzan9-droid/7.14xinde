@@ -275,6 +275,23 @@ document.querySelectorAll("[data-news-tabs]").forEach((section) => {
 
 // Keep draft de-duplication in memory only; never persist or report form values.
 const preparedInquiryDrafts = new WeakMap();
+
+// A draft form becomes interactive only after its submit handler is attached.
+function enableInquiryDraft(form) {
+  form.dataset.inquiryBound = "true";
+  form.querySelectorAll('button[type="submit"], input[type="submit"], [data-wcb-inquiry-fields]').forEach((control) => {
+    control.disabled = false;
+  });
+}
+
+function inquirySourcePage() {
+  const canonical = document.querySelector('link[rel="canonical"]');
+  try {
+    const page = new URL(canonical?.href || window.location.href);
+    if (page.origin === window.location.origin) return page.origin + page.pathname;
+  } catch (error) {}
+  return window.location.origin + window.location.pathname;
+}
 function openWhatsAppInquiry(form, message, statusSelector) {
   const url = `https://api.whatsapp.com/send?phone=8615908080040&text=${encodeURIComponent(message)}`;
   const status = form.querySelector(statusSelector);
@@ -328,11 +345,11 @@ if (quoteForm) {
 
     openWhatsAppInquiry(quoteForm, message, "[data-quote-status]");
   });
+  enableInquiryDraft(quoteForm);
 }
 
 /* Contact and category forms prepare a draft; the visitor sends it in WhatsApp. */
 document.querySelectorAll("[data-contact-inquiry]").forEach((form) => {
-  form.querySelector("[data-contact-submit]").disabled = false;
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const data = new FormData(form);
@@ -344,26 +361,31 @@ document.querySelectorAll("[data-contact-inquiry]").forEach((form) => {
           "مرحباً Pratt Oil، أحتاج إلى عرض سعر.", "",
           `الصفحة: ${title}`,
           `الاسم: ${value("name")}`,
-          `البريد الإلكتروني أو WhatsApp: ${value("contact") || value("email")}`,
+          ...(value("company") ? [`الشركة: ${value("company")}`] : []),
+          `البريد الإلكتروني أو WhatsApp: ${value("contact") || value("email") || "غير مذكور"}`,
+          ...(value("phone") ? [`الهاتف / WhatsApp: ${value("phone")}`] : []),
           `رقم القطعة أو الموديل: ${value("part_number") || value("part") || "غير مذكور"}`,
+          ...(value("quantity") ? [`الكمية: ${value("quantity")}`] : []),
+          ...(value("destination") ? [`وجهة التسليم: ${value("destination")}`] : []),
           `الرسالة: ${value("message")}`,
-          `رابط الصفحة: ${window.location.href}`
+          `رابط الصفحة: ${inquirySourcePage()}`
         ]
       : [
           "Hello Pratt Oil, I need an oilfield spare parts quotation.", "",
           `Page: ${title}`,
           `Name: ${value("name")}`,
           ...(value("company") ? [`Company: ${value("company")}`] : []),
-          `Email or WhatsApp: ${value("contact") || value("email")}`,
+          `Email or WhatsApp: ${value("contact") || value("email") || "Not provided"}`,
           ...(value("phone") ? [`Phone / WhatsApp: ${value("phone")}`] : []),
           `Part number / model: ${value("part_number") || value("part") || "Not provided"}`,
           ...(value("quantity") ? [`Quantity: ${value("quantity")}`] : []),
           ...(value("destination") ? [`Delivery destination: ${value("destination")}`] : []),
           `Message: ${value("message")}`,
-          `Page URL: ${window.location.href}`
+          `Page URL: ${inquirySourcePage()}`
         ];
     openWhatsAppInquiry(form, message.join("\n"), "[data-contact-inquiry-status]");
   });
+  enableInquiryDraft(form);
 });
 
 /* Product category sidebar dropdown (expand/collapse + active highlight) */
@@ -411,8 +433,7 @@ document.querySelectorAll("[data-product-detail-inquiry]").forEach(function (for
       ".ru-product-detail-copy h1, .wcb-cn-hero-copy h1, .brake-band-summary-copy h1, main h1"
     );
     var product = productTitle ? productTitle.textContent.trim() : "Oilfield spare part";
-    var canonical = document.querySelector('link[rel="canonical"]');
-    var pageUrl = canonical ? canonical.href : window.location.origin + window.location.pathname;
+    var pageUrl = inquirySourcePage();
     var isArabic = document.documentElement.lang === "ar";
     var lines = isArabic
       ? [
@@ -437,4 +458,5 @@ document.querySelectorAll("[data-product-detail-inquiry]").forEach(function (for
         ];
     openWhatsAppInquiry(form, lines.join("\n"), "[data-product-detail-inquiry-status]");
   });
+  enableInquiryDraft(form);
 });

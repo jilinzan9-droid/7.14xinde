@@ -9,7 +9,7 @@
         event.preventDefault();
       });
 
-      if (typeof window.openWhatsAppInquiry !== "function") return;
+      if (form.dataset.inquiryBound !== "true") return;
 
       var fields = form.querySelector("[data-wcb-inquiry-fields]");
       var button = form.querySelector("[data-wcb-inquiry-submit]");

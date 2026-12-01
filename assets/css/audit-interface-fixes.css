@@ -28,3 +28,14 @@ html[lang] body.country-supplier-page .country-company-reference figcaption {
   line-height: 1.6;
   color: #52646d;
 }
+
+/* Keep Arabic mobile carousel controls below the procurement copy. */
+@media (max-width: 720px) {
+  html[lang="ar"] #home .hero-carousel .carousel-arrow {
+    top: auto;
+    bottom: 14px;
+    transform: none;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

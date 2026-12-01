@@ -75,10 +75,16 @@ function env(options = {}) {
     const attrs = {product: 'data-product-detail-inquiry', contact: 'data-contact-inquiry', homepage: 'data-quote-form', zq: 'data-zq-inquiry'};
     const status = {textContent: '', children: [], append(...items) {this.children.push(...items);}, replaceChildren(...items) {this.children = items;}};
     const values = {model: 'ZQ203-100', requirement: 'Replacement parts', quantity: '2', details: PRIVATE, name: PRIVATE, contact: PRIVATE, email: PRIVATE, phone: PRIVATE, company: PRIVATE, country: PRIVATE, part: PRIVATE, message: PRIVATE, part_number: PRIVATE};
-    const form = {kind, values, status, handlers: {}, valid: true, elements: {}, hasAttribute(name) {return name === attrs[kind];},
+    const submit = {disabled: true};
+    const fields = {disabled: true};
+    const form = {kind, values, status, submit, fields, dataset: {}, handlers: {}, valid: true, elements: {}, hasAttribute(name) {return name === attrs[kind];},
       matches(sel) {return sel.includes('[' + attrs[kind] + ']');},
-      querySelector(sel) {return sel === '[data-contact-submit]' ? {disabled: true} : status;},
-      addEventListener(type, listener) {this.handlers[type] = listener;}, reportValidity() {return this.valid;}
+      querySelector(sel) {return sel === '[data-contact-submit]' ? submit : status;},
+      querySelectorAll(sel) {return sel.includes('button[type="submit"]') ? [submit, fields] : [];},
+      addEventListener(type, listener) {
+        if (this.failBinding) throw new Error('Simulated submit binding failure');
+        this.handlers[type] = listener;
+      }, reportValidity() {return this.valid;}
     };
     form.elements.model = {value: values.model, closest() {return form;}};
     forms.push(form); return form;
@@ -177,7 +183,10 @@ check('Catalog CSV download uses clean public path', news.events().at(-1)[1] ===
 
 for (const kind of ['product', 'contact', 'homepage']) {
   const formEnv = env({product: kind === 'product'}), form = formEnv.addForm(kind);
+  check(kind + ': initially disabled before shared code', form.submit.disabled && !form.dataset.inquiryBound);
   formEnv.run('script.js');
+  check(kind + ': enabled only after a submit listener is attached', form.submit.disabled === false && form.fields.disabled === false
+    && form.dataset.inquiryBound === 'true' && typeof form.handlers.submit === 'function');
   const target = {closest() {return form;}};
   formEnv.doc.dispatchEvent({type: 'input', target}); formEnv.doc.dispatchEvent({type: 'change', target});
   check(kind + ': form start deduplicated', formEnv.events().filter(x => x[1] === 'inquiry_start').length === 1);
@@ -192,6 +201,35 @@ for (const kind of ['product', 'contact', 'homepage']) {
   check(kind + ': prepared stage is not a sent lead', formEnv.events().filter(x => x[1] === 'inquiry_draft_prepared').every(x => x[2].inquiry_stage === 'draft_prepared'));
   check(kind + ': no private values in any analytics command', !JSON.stringify(formEnv.commands()).includes(PRIVATE));
 }
+
+for (const kind of ['product', 'contact', 'homepage']) {
+  const failed = env(), form = failed.addForm(kind);
+  form.failBinding = true;
+  assert.throws(() => failed.run('script.js'), /Simulated submit binding failure/);
+  check(kind + ': failed listener binding leaves the form disabled', form.submit.disabled && form.fields.disabled
+    && !form.dataset.inquiryBound && failed.opened.length === 0);
+}
+
+const cleanedContact = env({product: false});
+const cleanedForm = cleanedContact.addForm('contact');
+cleanedForm.values = {name: 'Draft Test', contact: 'reply@example.invalid', part: 'F-1600', message: 'Request details'};
+cleanedContact.run('script.js');
+cleanedForm.handlers.submit({preventDefault() {}});
+const cleanedDraft = new URL(cleanedContact.opened[0][0]).searchParams.get('text');
+check('Contact draft source uses canonical page without unrelated query or hash', cleanedDraft.includes('Page URL: https://www.pratt-oil.com' + product)
+  && !cleanedDraft.includes(PRIVATE) && !cleanedDraft.includes('#private'));
+
+const arabicContact = env({product: false, lang: 'ar'});
+const arabicForm = arabicContact.addForm('contact');
+arabicForm.values = {name: 'Draft Test', company: 'Example Company', email: 'reply@example.invalid', phone: '+12025550123',
+  part: 'ZQ203-100', quantity: '2 pcs', destination: 'Example City', message: 'Request details'};
+arabicContact.run('script.js');
+arabicForm.handlers.submit({preventDefault() {}});
+const arabicDraft = new URL(arabicContact.opened[0][0]).searchParams.get('text');
+check('Arabic draft retains the same procurement fields as English', ['الشركة: Example Company', 'الهاتف / WhatsApp: +12025550123',
+  'الكمية: 2 pcs', 'وجهة التسليم: Example City'].every(line => arabicDraft.includes(line)));
+check('Arabic draft fields never become analytics parameters', !JSON.stringify(arabicContact.commands()).includes('Example Company')
+  && !JSON.stringify(arabicContact.commands()).includes('Example City'));
 
 const redesignedContact = env({product: false, url: 'https://www.pratt-oil.com/en/contact/'});
 const fullContact = redesignedContact.addForm('contact');

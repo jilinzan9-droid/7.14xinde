@@ -12902,3 +12902,34 @@ body.standard-product-page .standard-product-highlight-grid article span,
 body.standard-product-page .standard-product-highlight-grid article small {
   color: #e1e5eb;
 }
+
+/* Procurement notes and no-script alternatives span the form grid. */
+form[data-product-detail-inquiry] > .product-rfq-details,
+form[data-product-detail-inquiry] > noscript,
+form[data-quote-form] > noscript,
+form[data-contact-inquiry] > noscript {
+  grid-column: 1 / -1;
+}
+form[data-product-detail-inquiry] > .product-rfq-details {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Put purchasing content before the long category navigation on phones. */
+@media (max-width: 760px) {
+  html[lang] body.ru-product-detail-page .ru-bomco-product-range .product-category-layout {
+    display: flex;
+    flex-direction: column;
+  }
+  html[lang] body.ru-product-detail-page .ru-bomco-product-range .product-category-layout > .product-category-main {
+    order: 0;
+    width: 100%;
+    min-width: 0;
+  }
+  html[lang] body.ru-product-detail-page .ru-bomco-product-range .product-category-layout > .product-sidebar {
+    order: 1;
+    width: 100%;
+    margin-top: 30px;
+  }
+}

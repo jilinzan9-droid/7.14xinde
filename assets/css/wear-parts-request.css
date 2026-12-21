@@ -1,0 +1,130 @@
+/* Part tables and the quote panel on the two pump guides. */
+.wear-guide .wear-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 27%);
+  gap: 32px;
+  align-items: center;
+}
+.wear-guide .wear-lead p { margin: 10px 0; line-height: 1.6; }
+.wear-guide .wear-lead figure { margin: 0; }
+.wear-guide .wear-lead img { width: 100%; height: 180px; object-fit: contain; background: white; }
+.wear-guide .wear-lead figcaption { margin-top: 8px; color: #4c6170; font-size: 13px; line-height: 1.45; }
+body.technical-parts-guide .wear-guide .article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(342px, 32%);
+  gap: clamp(22px, 3vw, 46px);
+  align-items: start;
+  padding-block: 36px 56px;
+}
+.wear-guide .article-section > h2:not(:first-child) { margin-top: 28px; }
+.wear-guide .tip {
+  margin-block: 16px;
+  padding: 17px 20px;
+  background: #fff8e8;
+  border-left: 4px solid #daab41;
+  line-height: 1.6;
+}
+.wear-guide .tip p { margin-block: 6px 0; }
+.wear-guide .article-content .quantity { display: none; }
+.wear-guide.is-interactive .article-content .quantity { display: table-cell; width: 86px; text-align: center; }
+.wear-guide .quantity input {
+  display: block;
+  width: 68px;
+  min-height: 38px;
+  margin: auto;
+  padding: 6px;
+  font: inherit;
+  font-size: 16px;
+  color: #11324c;
+  background: #fff;
+  border: 1px solid #9cb5cb;
+  border-radius: 4px;
+  text-align: center;
+}
+.wear-guide .quantity input:invalid { border: 2px solid #ac2819; }
+.wear-guide .article-content tbody th { width: 29%; }
+.wear-guide .article-content tbody th a { font-variant-numeric: tabular-nums; }
+.wear-guide .wear-inquiry {
+  min-width: 0;
+  padding: 20px;
+  border-top: 4px solid #126ad7;
+  background: #eef5fb;
+  color: #18364e;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.wear-guide .wear-inquiry h2 { margin: 4px 0 12px; color: #10365a; font-size: 23px; }
+.wear-guide .wear-inquiry .wear-kicker {
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #16588b;
+}
+.wear-guide .wear-inquiry textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-block: 12px;
+  padding: 11px;
+  background: white;
+  border: 1px solid #96adc1;
+  border-radius: 4px;
+  color: #18364e;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.42;
+  resize: vertical;
+}
+.wear-guide .wear-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.wear-guide .wear-inquiry button {
+  flex: 1 0 auto;
+  padding: 10px 8px;
+  min-height: 42px;
+  cursor: pointer;
+  color: #114972;
+  font-size: 14px;
+  font-weight: 600;
+  background: white;
+  border: 1px solid #87a7c1;
+  border-radius: 4px;
+}
+.wear-guide .wear-inquiry [data-method="copy"] { color: white; background: #095bb7; border-color: #095bb7; }
+.wear-guide .wear-inquiry button:hover { background: #033c7d; color: white; }
+.wear-guide .wear-inquiry a { text-decoration: underline; text-underline-offset: 3px; color: #074d9d; }
+.wear-guide .wear-help, .wear-guide .wear-download, .wear-guide .wear-notice { font-size: 14px; }
+.wear-guide .wear-help { margin: 12px 0; }
+.wear-guide .wear-notice:not(:empty) { margin: 8px 0; color: #163960; font-weight: 600; }
+.wear-guide .wear-notice:empty, .wear-guide .wear-inquiry [hidden] { display: none; }
+.wear-guide .wear-rebuild { margin-bottom: 12px; }
+.wear-guide :is(button, input, textarea, a):focus-visible { outline: 3px solid #b96d04; outline-offset: 2px; }
+@media (min-width: 901px) and (min-height: 820px) {
+  .wear-guide .wear-inquiry { position: sticky; top: 155px; }
+}
+@media (max-width: 900px) {
+  body.technical-parts-guide .wear-guide .article-layout,
+  .wear-guide .wear-lead { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .wear-guide .wear-lead figure { max-width: 360px; margin-inline: auto; }
+  .wear-guide .wear-lead img { height: 148px; }
+  .wear-guide .wear-inquiry { padding: 16px; }
+}
+@media (max-width: 560px) {
+  body.technical-parts-guide .wear-guide .article-content :is(td, th) { font-size: 14px; padding: 8px 5px; line-height: 1.4; }
+  .wear-guide .quantity input { width: 54px; padding: 4px; }
+  .wear-guide.is-interactive .article-content .quantity { width: 62px; }
+  .wear-guide .article-content tbody th { width: 1%; }
+  .wear-guide .tip { padding: 14px; }
+}
+/* The site-wide floating link would cover the quantity column. The header and draft both keep WhatsApp. */
+body:has(.wear-guide.is-interactive) a.floating-whatsapp { display: none !important; }
+.wear-guide .review-link { display: none; }
+@media (max-width: 900px), (max-height: 819px) {
+  .wear-guide.is-interactive .review-link {
+    display: block;
+    text-align: right;
+    font-weight: 600;
+    padding: 4px 0 10px;
+    color: #074d9d;
+  }
+}

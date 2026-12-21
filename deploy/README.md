@@ -13,7 +13,7 @@ Pushes to `main` trigger `.github/workflows/deploy.yml`. The workflow builds an 
 
 The deployment key is dedicated to this repository and restricted to the receiver command in `authorized_keys`. It does not provide an interactive shell. Private keys must never be committed. Changing the receiver in this repository requires an administrator to install the reviewed script on the server; a website release cannot replace it.
 
-Only the static website directories `assets/`, `en/`, `ar/`, `admin/`, `privacy-policy/`, `terms/` and the listed root website files are packaged. Git metadata, workflow files, deployment scripts and historical backups are excluded. Each archive includes a fresh manifest with file sizes and SHA256 hashes; the receiver rejects unexpected files, links, path traversal, unsupported metadata and oversized archives. Transfers and validation use bounded chunks.
+Only the static website directories `assets/`, `en/`, `ar/`, `ru/`, `admin/`, `privacy-policy/`, `terms/` and the listed root website files are packaged. Git metadata, workflow files, deployment scripts and historical backups are excluded. Each archive includes a fresh manifest with file sizes and SHA256 hashes; the receiver rejects unexpected files, links, path traversal, unsupported metadata and oversized archives. Transfers and validation use bounded chunks.
 
 Before packaging, `python3 deploy/validate_site.py` checks the actual HTML and CSS references, anchors, canonical URLs, reciprocal hreflang, sitemap coverage and JSON-LD. A failed check stops automatic publication. This is a static-file check; it does not verify message delivery or search-engine indexing.
 

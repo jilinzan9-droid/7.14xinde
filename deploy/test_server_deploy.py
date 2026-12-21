@@ -79,6 +79,12 @@ def archive_bytes(files=None, manifest=None, entries=None, include_manifest=True
 
 
 class ArchiveValidationTests(unittest.TestCase):
+    def test_russian_static_directory(self):
+        self.assertEqual(str(receiver.site_path("ru/products/valve/index.html")), "ru/products/valve/index.html")
+        for unsupported in ("ru/wp-config.php", "ru/.env", "ru/../index.html", "ru/dump.sql", "ru/site.zip"):
+            with self.assertRaises(ValueError):
+                receiver.site_path(unsupported)
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory(prefix="pratt-receiver-test-")
         self.addCleanup(self.temporary.cleanup)

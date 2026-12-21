@@ -55,9 +55,9 @@
   const isProduct = Boolean(document.querySelector("[data-product-overview], [data-product-detail-inquiry], [data-zq-inquiry], .wcb-cn-hero, .brake-band-summary-copy"));
   const productSlug = isProduct ? (path.match(/\/products\/([a-z0-9-]+)\//) || [])[1] || "other" : "none";
   const isReference = Boolean(document.querySelector("[data-pump-reference-table], [data-parts-catalog], [data-product-reference], .lp-reference"));
-  const isNews = /\/(en|ar)\/news\/[^/]+\/$/.test(path) && !/\/(company-news|industry-news)\/$/.test(path);
+  const isNews = /\/(en|ar|ru)\/news\/[^/]+\/$/.test(path) && !/\/(company-news|industry-news)\/$/.test(path);
   const pageType = isProduct ? "product" : /\/contact\//.test(path) ? "contact"
-    : path === "/" || path === "/ar/" ? "homepage"
+    : path === "/" || path === "/ar/" || path === "/ru/" ? "homepage"
     : /\/parts-reference\//.test(path) || isBrakePartsReference ? "parts_reference"
     : isNews ? (isReference ? "reference_guide" : "news")
     : /\/products\//.test(path) ? "product_category" : "other";
@@ -71,7 +71,7 @@
       page_type: pageType,
       product_slug: productSlug,
       content_slug: contentSlug,
-      ui_language: document.documentElement.lang === "ar" ? "ar" : "en"
+      ui_language: ["ar", "ru"].includes(document.documentElement.lang) ? document.documentElement.lang : "en"
     });
   };
 

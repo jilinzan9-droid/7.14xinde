@@ -16,7 +16,7 @@ import tarfile
 import tempfile
 
 
-DIRECTORIES = {"assets", "en", "ar", "admin", "privacy-policy", "terms"}
+DIRECTORIES = {"assets", "en", "ar", "ru", "admin", "privacy-policy", "terms"}
 ROOT_FILES = {
     "index.html", "styles.css", "script.js", "robots.txt", "sitemap.xml",
     "DEPLOYMENT-CHECKLIST.md", "IMAGE-SLOTS.md",

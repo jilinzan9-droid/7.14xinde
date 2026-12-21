@@ -1,5 +1,5 @@
 {
-  "version": "20261021",
+  "version": "20261221",
   "routes": [
     {
       "source": "/ar/about-us/",
@@ -882,68 +882,13 @@
       "reason": "Use existing company logo for legacy icon requests"
     },
     {
-      "source": "/ru/",
-      "target": "/",
-      "reason": "Retired Russian site section: current English homepage"
-    },
-    {
-      "source": "/ru/contact/",
-      "target": "/en/contact/",
-      "reason": "Retired Russian section: current contact page"
-    },
-    {
-      "source": "/ru/products/",
-      "target": "/en/products/",
-      "reason": "Retired Russian section: current catalogue"
-    },
-    {
-      "source": "/ru/products/atd-prodvigayuschaya-mufta/",
-      "target": "/en/products/atd-prodvigayuschaya-mufta/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/bolshaya-peredacha-p3100007aa/",
       "target": "/en/products/bolshaya-peredacha-p3100007aa/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/burovoy-gidravlicheskiy-klyuch-serii-tq/",
-      "target": "/en/products/burovoy-gidravlicheskiy-klyuch-serii-tq/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovoy-gidravlicheskiy-klyuch-serii-zq/",
-      "target": "/en/products/burovoy-gidravlicheskiy-klyuch-serii-zq/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovoy-nasos-iznos-plastiny/",
-      "target": "/en/products/burovoy-nasos-iznos-plastiny/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovoy-nasos-udlinitel-sterzhnya-2/",
-      "target": "/en/products/burovoy-nasos-udlinitel-sterzhnya-2/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovoy-nasos-udlinitel-sterzhnya/",
-      "target": "/en/products/burovoy-nasos-udlinitel-sterzhnya/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/burovye-gidravlicheskiy-klyuch-tq178-16-tq178-16y-tq340-35-tq356-55-gidravlicheskiy-klyuch-serii/",
       "target": "/en/products/burovye-gidravlicheskiy-klyuch-tq178-16-tq178-16y-tq340-35-tq356-55-gidravlicheskiy-klyuch-serii/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovye-nasosy-iznos-plastiny/",
-      "target": "/en/products/burovye-nasosy-iznos-plastiny/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/burovye-vertlyug-sl/",
-      "target": "/en/products/burovye-vertlyug-sl/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
@@ -982,33 +927,8 @@
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/cb-shinno-pnevmaticheskaya-mufta/",
-      "target": "/en/products/cb-shinno-pnevmaticheskaya-mufta/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/diafragma-kompensatora-kb75-kb45/",
-      "target": "/en/products/diafragma-kompensatora-kb75-kb45/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/dvoynoy-napravlyayuschiy-kran-sd-00e/",
-      "target": "/en/products/dvoynoy-napravlyayuschiy-kran-sd-00e/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/eatonairflex-wcb-vodoohladitelnyy-tormoz-vspomogatelnyy-tormoz/",
       "target": "/en/products/eatonairflex-wcb-vodoohladitelnyy-tormoz-vspomogatelnyy-tormoz/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/elevator-burilnoy-truby-cd/",
-      "target": "/en/products/elevator-burilnoy-truby-cd/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/elevator-burilnoy-truby-cdz/",
-      "target": "/en/products/elevator-burilnoy-truby-cdz/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
@@ -1027,98 +947,8 @@
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/gidravlicheskiy-korpus-gidrokorobka/",
-      "target": "/en/products/gidravlicheskiy-korpus-gidrokorobka/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/gidravlicheskiy-nasos-ms35-ava/",
-      "target": "/en/products/gidravlicheskiy-nasos-ms35-ava/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/gidravlicheskiy-nasos-p25x378beiu25-7/",
-      "target": "/en/products/gidravlicheskiy-nasos-p25x378beiu25-7/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/gidravlicheskiy-tsilindr-v-sbore/",
-      "target": "/en/products/gidravlicheskiy-tsilindr-v-sbore/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/gidrokorobka/",
-      "target": "/en/products/gidrokorobka/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/homut-shtoka-v-sbore-burovgo-nasosa/",
-      "target": "/en/products/homut-shtoka-v-sbore-burovgo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/homut-vtulki-dlya-nasosa/",
-      "target": "/en/products/homut-vtulki-dlya-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapan-dlya-burovogo-nasosa/",
-      "target": "/en/products/klapan-dlya-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapan-dlya-burovyh-nasosov/",
-      "target": "/en/products/klapan-dlya-burovyh-nasosov/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapan-nabor-instrument-semnik/",
-      "target": "/en/products/klapan-nabor-instrument-semnik/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapan-protivozataskivatelya-fp-l6/",
-      "target": "/en/products/klapan-protivozataskivatelya-fp-l6/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/klapan-reversivnyy-elektromagnitnyy-vzryvozaschischennyy-bkd-z-x1/",
       "target": "/en/products/klapan-reversivnyy-elektromagnitnyy-vzryvozaschischennyy-bkd-z-x1/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapan-v-sbore-dlya-nasosa/",
-      "target": "/en/products/klapan-v-sbore-dlya-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/klapany-burovyh-nasosov/",
-      "target": "/en/products/klapany-burovyh-nasosov/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/kolenchatyy-val/",
-      "target": "/en/products/kolenchatyy-val/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/kolenval-burovogo-nasosa-v-sbore/",
-      "target": "/en/products/kolenval-burovogo-nasosa-v-sbore/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/kompensator-v-sbore-nasosa-kb45-kb75/",
-      "target": "/en/products/kompensator-v-sbore-nasosa-kb45-kb75/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/korpus-v-sbore-pkr-560/",
-      "target": "/en/products/korpus-v-sbore-pkr-560/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/kronblok-serii-tc/",
-      "target": "/en/products/kronblok-serii-tc/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
@@ -1132,68 +962,8 @@
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/parkovochnyy-klapan-bk-f-z/",
-      "target": "/en/products/parkovochnyy-klapan-bk-f-z/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/parkovochnyy-klapan-dg17v-3-2n-60/",
-      "target": "/en/products/parkovochnyy-klapan-dg17v-3-2n-60/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzher-burovogo-nasosa-2/",
-      "target": "/en/products/plunzher-burovogo-nasosa-2/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzher-burovogo-nasosa/",
-      "target": "/en/products/plunzher-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzhernyy-nasos-a10vso10dr52r-ppa14n00/",
-      "target": "/en/products/plunzhernyy-nasos-a10vso10dr52r-ppa14n00/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzhernyy-nasos-bkd-z3/",
-      "target": "/en/products/plunzhernyy-nasos-bkd-z3/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzhernyy-nasos-bolshoy-shtok/",
-      "target": "/en/products/plunzhernyy-nasos-bolshoy-shtok/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzhernyy-nasos-kolenchatyy-val/",
-      "target": "/en/products/plunzhernyy-nasos-kolenchatyy-val/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/plunzhernyy-nasos-probkovyy-kran/",
-      "target": "/en/products/plunzhernyy-nasos-probkovyy-kran/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/plunzhernyy-nasos-uplotnitelnaya-gayka/",
       "target": "/en/products/plunzhernyy-nasos-uplotnitelnaya-gayka/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/polzun-burovogo-nasosa/",
-      "target": "/en/products/polzun-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/porshen-burovogo-nasosa-2/",
-      "target": "/en/products/porshen-burovogo-nasosa-2/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/porshen-burovogo-nasosa/",
-      "target": "/en/products/porshen-burovogo-nasosa/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
@@ -1202,23 +972,8 @@
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/predohranitelnyy-tsilindr/",
-      "target": "/en/products/predohranitelnyy-tsilindr/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/privod-otbora-moschnosti-852hvakr-f6xs/",
-      "target": "/en/products/privod-otbora-moschnosti-852hvakr-f6xs/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/promezhutochnyy-val/",
       "target": "/en/products/promezhutochnyy-val/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/pruzhinnyy-predohranitelnyy-klapan/",
-      "target": "/en/products/pruzhinnyy-predohranitelnyy-klapan/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
@@ -1227,168 +982,13 @@
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/rabochiy-tsilindr-v-sbore/",
-      "target": "/en/products/rabochiy-tsilindr-v-sbore/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/rabochiy-tsilindr/",
-      "target": "/en/products/rabochiy-tsilindr/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/raspredelitel-solenoidnyy-ak4z60a-149119425/",
-      "target": "/en/products/raspredelitel-solenoidnyy-ak4z60a-149119425/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/raspredelitel-solenoidnyy-bk-f-w3/",
-      "target": "/en/products/raspredelitel-solenoidnyy-bk-f-w3/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/reguliruyuschiy-klapan-hd-2-fx/",
-      "target": "/en/products/reguliruyuschiy-klapan-hd-2-fx/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/reversivnyy-klapan-gdfw-02-2b2-d24a52/",
-      "target": "/en/products/reversivnyy-klapan-gdfw-02-2b2-d24a52/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/rotora-burovoy-ustanovki-zp/",
-      "target": "/en/products/rotora-burovoy-ustanovki-zp/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/rotornye-klinya-sds-sdml-sdxl/",
-      "target": "/en/products/rotornye-klinya-sds-sdml-sdxl/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/ruchka-tormoza/",
-      "target": "/en/products/ruchka-tormoza/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/shesterenchatyy-nasos-7049112042/",
-      "target": "/en/products/shesterenchatyy-nasos-7049112042/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/shesternya/",
-      "target": "/en/products/shesternya/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/shinno-pnevmaticheskaya-mufta/",
-      "target": "/en/products/shinno-pnevmaticheskaya-mufta/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/shtok-porshnya-burovogo-nasosa/",
-      "target": "/en/products/shtok-porshnya-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/shtrop-odnoplechnyy-serii-dh/",
-      "target": "/en/products/shtrop-odnoplechnyy-serii-dh/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/tormoz-burovoy-lebedki-lenta-tormoznaya/",
       "target": "/en/products/tormoz-burovoy-lebedki-lenta-tormoznaya/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {
-      "source": "/ru/products/tormoznoy-klapan-bk-f-s/",
-      "target": "/en/products/tormoznoy-klapan-bk-f-s/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/tormoznoy-klapan-lt07mka-2x/",
-      "target": "/en/products/tormoznoy-klapan-lt07mka-2x/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
       "source": "/ru/products/tsilindr-gidrousilitelya-rulya-z02030900002aa/",
       "target": "/en/products/tsilindr-gidrousilitelya-rulya-z02030900002aa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/udlinitel-porshnevogo-shtoka/",
-      "target": "/en/products/udlinitel-porshnevogo-shtoka/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/uplotnenie-plunzhera/",
-      "target": "/en/products/uplotnenie-plunzhera/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/uplotnenie-plunzhernogo-nasosa-2/",
-      "target": "/en/products/uplotnenie-plunzhernogo-nasosa-2/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/uplotnenie-plunzhernogo-nasosa/",
-      "target": "/en/products/uplotnenie-plunzhernogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/uplotnenie-vtulki/",
-      "target": "/en/products/uplotnenie-vtulki/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/uzel-predohranitelnogo-tsilindra/",
-      "target": "/en/products/uzel-predohranitelnogo-tsilindra/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/val-shesternya-dlya-burovogo-nasosa/",
-      "target": "/en/products/val-shesternya-dlya-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/vertikalnaya-zaglushka/",
-      "target": "/en/products/vertikalnaya-zaglushka/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/vozdushnyy-klapan-xj-15/",
-      "target": "/en/products/vozdushnyy-klapan-xj-15/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/vtulka-burovogo-nasosa/",
-      "target": "/en/products/vtulka-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/vtulki-burovogo-nasosa/",
-      "target": "/en/products/vtulki-burovogo-nasosa/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/vyhodnoy-val/",
-      "target": "/en/products/vyhodnoy-val/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/wpt-stseplenie-prodvigayuschego-diska/",
-      "target": "/en/products/wpt-stseplenie-prodvigayuschego-diska/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/wpt-stseplenie-treniya-otbor-moschnosti-wpt-type-1-pto/",
-      "target": "/en/products/wpt-stseplenie-treniya-otbor-moschnosti-wpt-type-1-pto/",
-      "reason": "Retired Russian prefix: same existing product identifier"
-    },
-    {
-      "source": "/ru/products/wpt-tormoz-s-vodyanym-ohlazhdeniem/",
-      "target": "/en/products/wpt-tormoz-s-vodyanym-ohlazhdeniem/",
       "reason": "Retired Russian prefix: same existing product identifier"
     },
     {

@@ -24,6 +24,6 @@
 ## Site Standard
 
 - Every public HTML page must include the shared `analytics.js` with `defer` before `</head>`. Use a valid path and update its version parameter when the tracking configuration changes.
-- Keep only English and Arabic language options.
-- Commit changes to the static site root, including `assets/`, `en/`, `ar/`, `index.html`, `styles.css`, `script.js`, `robots.txt`, and `sitemap.xml`, and push to `main` to deploy.
+- Offer English, Arabic and Russian. Link directly to equivalent translations where available.
+- Commit changes to the static site root, including `assets/`, `en/`, `ar/`, `ru/`, `index.html`, `styles.css`, `script.js`, `robots.txt`, and `sitemap.xml`, and push to `main` to deploy.
 - Do not upload `source-images/` or `tools/` to the public server unless they are intentionally needed for maintenance.

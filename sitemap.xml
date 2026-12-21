@@ -1702,7 +1702,7 @@
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/news/company-news/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/company-news/" />
     <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/company-news/" />
   </url>
@@ -1714,7 +1714,7 @@
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/news/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/" />
     <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/" />
   </url>
@@ -3106,7 +3106,7 @@
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/products/spm-tws600-fracturing-pump-spare-parts/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/products/tormoz-burovoy-lebedki-jc2811-06-12-00/</loc>
@@ -3512,6 +3512,24 @@
     <lastmod>2026-12-21</lastmod>
     <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/frac-pump-packing-plunger-identification/" />
     <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/frac-pump-packing-plunger-identification/" />
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/qws2500-fluid-end-parts-cover-seal-numbers/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/qws2500-fluid-end-parts-cover-seal-numbers/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/qws2500-fluid-end-parts-cover-seal-numbers/" />
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/spm-tws600s-fluid-end-cover-seals/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/spm-tws600s-fluid-end-cover-seals/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/spm-tws600s-fluid-end-cover-seals/" />
+  </url>
+  <url>
+    <loc>https://www.pratt-oil.com/en/news/yc-travelling-block-spare-parts-guide/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <html:link rel="alternate" hreflang="en" href="https://www.pratt-oil.com/en/news/yc-travelling-block-spare-parts-guide/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://www.pratt-oil.com/en/news/yc-travelling-block-spare-parts-guide/" />
   </url>
   <url>
     <loc>https://www.pratt-oil.com/en/news/frac-pump-valves-seats-purchasing-checklist/</loc>

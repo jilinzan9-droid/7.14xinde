@@ -17,3 +17,44 @@
 .conversion-photos img{height:auto}.hero-image img{width:100%;height:auto}
 @media(max-width:520px){.header-cta{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Keep model-specific part numbers adjacent to the component names. */
+#consumables {
+  scroll-margin-top: 110px;
+  margin-bottom: 42px;
+}
+#consumables h3 { margin: 0 0 8px; }
+#consumables p { max-width: 78ch; color: var(--muted); }
+#consumables a { color: #075685; text-decoration: underline; text-underline-offset: 3px; }
+#consumables a:hover, #consumables a:focus-visible { color: #903e0b; }
+.consumable-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 20px 0 16px;
+}
+.consumable-lists table { width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; }
+.consumable-lists caption {
+  background: var(--ink);
+  color: white;
+  text-align: left;
+  padding: 10px 16px;
+  font-size: 18px;
+  font-weight: 700;
+  border-left: 4px solid var(--orange);
+}
+.consumable-lists th, .consumable-lists td {
+  text-align: left;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.consumable-lists thead { background: var(--pale); }
+.consumable-lists tbody th { font-weight: 400; }
+.consumable-lists tbody tr:hover { background: #f6f9fb; }
+.consumable-lists td { padding-block: 0; white-space: nowrap; }
+.consumable-lists td a { display: inline-block; line-height: 1.4; padding-block: 12px; font-weight: 700; }
+@media (max-width: 830px) {
+  .consumable-lists { grid-template-columns: minmax(0, 1fr); }
+  .consumable-lists th, .consumable-lists td { padding-inline: 10px; }
+  .consumable-lists table { font-size: 14px; }
+}

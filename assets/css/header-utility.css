@@ -167,3 +167,34 @@ body .site-header.has-header-utility > .topbar {
     display: none;
   }
 }
+
+/* Alternate languages on campaign pages that do not have the standard navigation. */
+.header-utility .utility-languages {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-inline-start: auto;
+  font-size: 13px;
+  font-weight: 600;
+}
+.header-utility .utility-languages a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  text-decoration: none;
+  color: #12589e;
+}
+.header-utility .utility-languages a:hover,
+.header-utility .utility-languages a:focus-visible {
+  text-decoration: underline;
+}
+@media (max-width: 380px) {
+  .header-utility .header-utility-inner:has(.utility-languages) {
+    padding-inline: 8px;
+    column-gap: 6px;
+  }
+  .header-utility .utility-languages {
+    gap: 7px;
+    font-size: 12px;
+  }
+}

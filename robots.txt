@@ -1,7 +1,8 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
 Disallow: /source-images/
 Disallow: /tools/
 Disallow: /admin/
 Sitemap: https://www.pratt-oil.com/sitemap.xml
+Sitemap: https://www.pratt-oil.com/ru/sitemap_index.xml

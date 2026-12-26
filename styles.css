@@ -372,7 +372,7 @@ body.news-category-page .news-card-link .news-badge {
   text-transform: none;
 }
 
-body.news-category-page .news-card h3 {
+body.news-category-page .news-card :is(h3,h2:where(.pratt-section-heading)) {
   grid-column: 2;
   margin: 0;
   color: #222;
@@ -453,7 +453,7 @@ body.news-category-page .news-card .read-more::after {
   }
 
   body.news-category-page .news-card-link .news-badge,
-  body.news-category-page .news-card h3,
+  body.news-category-page .news-card :is(h3,h2:where(.pratt-section-heading)),
   body.news-category-page .news-card p,
   body.news-category-page .news-card .read-more,
   body.news-category-page .news-card .news-read-more {
@@ -461,7 +461,7 @@ body.news-category-page .news-card .read-more::after {
     margin-left: 5px;
   }
 
-  body.news-category-page .news-card h3 {
+  body.news-category-page .news-card :is(h3,h2:where(.pratt-section-heading)) {
     margin-top: 8px;
     margin-bottom: 14px;
     font-size: 22px;
@@ -2876,7 +2876,7 @@ body[dir="rtl"] .carousel-arrow-next {
   gap: 14px;
 }
 
-.product-card h3 {
+.product-card :is(h3,h2:where(.pratt-section-heading)) {
   margin: 0;
   font-size: 21px;
 }
@@ -2995,7 +2995,7 @@ body[dir="rtl"] .carousel-arrow-next {
   transform: scale(1.05);
 }
 
-.product-entry-section .product-card h3 {
+.product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: -webkit-box;
   min-height: 47px;
   margin: 0;
@@ -3101,7 +3101,7 @@ body.home-en .product-entry-section .product-card-media img {
   background: #fff;
 }
 
-body.home-en .product-entry-section .product-card h3 {
+body.home-en .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: block;
   min-height: 50px;
   padding: 0 18px;
@@ -3206,8 +3206,8 @@ body.en-product-catalog-page .featured-products-section .product-card:hover .pro
   transform: none;
 }
 
-body.home-en:not(.home-ar) .product-entry-section .product-card h3,
-body.en-product-catalog-page .featured-products-section .product-card h3 {
+body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)),
+body.en-product-catalog-page .featured-products-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: -webkit-box;
   min-height: 0;
   margin: 0;
@@ -3337,7 +3337,7 @@ body.en-product-catalog-page .featured-products-section .mini-btn.dark {
   background: #fff;
 }
 
-.featured-products-section .product-card h3 {
+.featured-products-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: block;
   min-height: 50px;
   padding: 0 18px;
@@ -3797,7 +3797,7 @@ body.home-en .company-news-card h3 {
   text-transform: uppercase;
 }
 
-.news-card h3 {
+.news-card :is(h3,h2:where(.pratt-section-heading)) {
   margin: 0;
   color: var(--green-dark);
   font-size: clamp(18px, 1.45vw, 21px);
@@ -4253,7 +4253,7 @@ body[dir="rtl"] .breadcrumb {
   background: var(--white);
 }
 
-.info-panel h3 {
+.info-panel :is(h3,h2:where(.pratt-section-heading)) {
   margin: 0 0 12px;
 }
 
@@ -4768,7 +4768,7 @@ body[dir="rtl"] .floating-whatsapp {
     height: 100%;
   }
 
-  .product-entry-section .product-card h3 {
+  .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 45px;
     padding: 11px 10px;
     font-size: 14px;
@@ -4815,7 +4815,7 @@ body[dir="rtl"] .floating-whatsapp {
     gap: 18px 16px;
   }
 
-  body.home-en .product-entry-section .product-card h3 {
+  body.home-en .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 44px;
     padding: 0 10px;
     font-size: 14px;
@@ -4857,8 +4857,8 @@ body[dir="rtl"] .floating-whatsapp {
     padding: 8px;
   }
 
-  body.home-en:not(.home-ar) .product-entry-section .product-card h3,
-  body.en-product-catalog-page .featured-products-section .product-card h3 {
+  body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)),
+  body.en-product-catalog-page .featured-products-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     font-size: 17px;
     line-height: 1.18;
   }
@@ -5131,8 +5131,8 @@ body[dir="rtl"] .floating-whatsapp {
     aspect-ratio: 16 / 10;
   }
 
-  html[lang="ar"] .product-entry-section .product-card h3,
-  html[lang="ru"] .product-entry-section .product-card h3 {
+  html[lang="ar"] .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)),
+  html[lang="ru"] .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 44px;
     font-size: 15px;
   }
@@ -7181,8 +7181,8 @@ body.en-product-catalog-page .featured-products-section .product-card:hover .pro
   transform: none;
 }
 
-body.home-en:not(.home-ar) .product-entry-section .product-card h3,
-body.en-product-catalog-page .featured-products-section .product-card h3 {
+body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)),
+body.en-product-catalog-page .featured-products-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: block;
   min-height: 52px;
   margin: 0;
@@ -7233,8 +7233,8 @@ body.home-en:not(.home-ar) .product-more-row {
     height: 280px;
   }
 
-  body.home-en:not(.home-ar) .product-entry-section .product-card h3,
-  body.en-product-catalog-page .featured-products-section .product-card h3 {
+  body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)),
+  body.en-product-catalog-page .featured-products-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 48px;
     padding: 0 12px;
     font-size: 15px;
@@ -9851,7 +9851,7 @@ body.home-en:not(.home-ar) .product-entry-section .product-card-media img {
   object-fit: contain;
 }
 
-body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: block;
   min-height: 0;
   margin: 0;
@@ -10331,7 +10331,7 @@ body.standard-product-page .standard-product-highlight-grid article,
     padding: 8px;
   }
 
-  body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+  body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     font-size: 17px;
   }
 
@@ -11530,7 +11530,7 @@ body.home-en:not(.home-ar) .product-entry-section .product-card:hover .product-c
   transform: scale(1.025);
 }
 
-body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   display: block;
   min-height: 60px;
   margin: 0;
@@ -11597,7 +11597,7 @@ body.home-en:not(.home-ar) .product-entry-section .card-actions {
     padding: 0;
   }
 
-  body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+  body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 44px;
     padding: 10px 8px;
     font-size: 13px;
@@ -12318,7 +12318,7 @@ body.home-en:not(.home-ar) .home-services-section .section-heading h2 {
   line-height: 1.12;
 }
 
-body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
   min-height: 50px;
   padding: 12px 12px;
   font-size: 16px;
@@ -12364,7 +12364,7 @@ body.home-en:not(.home-ar) .news-events-section .section-heading h2 {
     font-size: 26px;
   }
 
-  body.home-en:not(.home-ar) .product-entry-section .product-card h3 {
+  body.home-en:not(.home-ar) .product-entry-section .product-card :is(h3,h2:where(.pratt-section-heading)) {
     min-height: 44px;
     padding: 10px 8px;
     font-size: 14px;
@@ -12933,3 +12933,6 @@ form[data-product-detail-inquiry] > .product-rfq-details {
     margin-top: 30px;
   }
 }
+
+/* Section-level card headings on catalogue, news and support pages. */
+.info-panel h2.pratt-section-heading {font-size:1.17em;line-height:1.35;}

@@ -27,3 +27,9 @@
 - Offer English, Arabic and Russian. Link directly to equivalent translations where available.
 - Commit changes to the static site root, including `assets/`, `en/`, `ar/`, `ru/`, `index.html`, `styles.css`, `script.js`, `robots.txt`, and `sitemap.xml`, and push to `main` to deploy.
 - Do not upload `source-images/` or `tools/` to the public server unless they are intentionally needed for maintenance.
+
+## Google Search Console after keyword updates
+
+1. Verify the live English or Russian URLs return 200, allow indexing and declare the intended canonical. Check the updated URLs and accurate modification dates in the public sitemap.
+2. After each keyword release, use the connected Search Console owner property `https://www.pratt-oil.com/` to resubmit the affected sitemap. English pages use `https://www.pratt-oil.com/sitemap.xml`. Russian pages use `https://www.pratt-oil.com/ru/sitemap_index.xml`.
+3. Check Search Console's submission receipt, pending status, download time and errors. Inspect the changed URLs. Report coverage and last crawl separately from submission. For priority URLs still outside the index, use Request indexing in URL Inspection when available. If access or quota prevents a submission, record the outstanding URLs.

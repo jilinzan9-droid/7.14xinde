@@ -1,5 +1,5 @@
 {
-  "version": "20261124-wcb2-standard",
+  "version": "20261226-parts",
   "catalogs": [
     {
       "model": "12-P-160",
@@ -529,6 +529,391 @@
     }
   ],
   "records": [
+    {
+      "number": "01.04-10M",
+      "model": "ZQ203",
+      "description": "Power tong fork",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-10m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-09M",
+      "model": "ZQ203",
+      "description": "Power tong gland",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-09m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-08M",
+      "model": "ZQ203",
+      "description": "Power tong spacer ring",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-08m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-06M",
+      "model": "ZQ203",
+      "description": "Power tong bushing",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-06m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-05M",
+      "model": "ZQ203",
+      "description": "Power tong cylinder liner",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-05m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-03M",
+      "model": "ZQ203",
+      "description": "Power tong piston",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-03m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "01.04-04M",
+      "model": "ZQ203",
+      "description": "Power tong piston rod",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-serii/#pn-buy-01-04-04m",
+      "context": "Product selection · Hydraulic Power Tong Parts for the ZQ203"
+    },
+    {
+      "number": "W14-07-901",
+      "model": "ATD14",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w14-07-901",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "W18-07-900",
+      "model": "ATD18",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w18-07-900",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "W24-07-900",
+      "model": "ATD24",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w24-07-900",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "W27-07-900",
+      "model": "ATD27",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w27-07-900",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "W30-07-900",
+      "model": "ATD30",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w30-07-900",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "W36-07-900",
+      "model": "ATD36",
+      "description": "Drawworks clutch friction disc",
+      "url": "/en/products/pnevmaticheskaya-mufta-burovoy-lebedk/#pn-buy-w36-07-900",
+      "context": "Product selection · Drawworks Clutch Assemblies and ATD Friction Discs"
+    },
+    {
+      "number": "AH36001-05.12A.00",
+      "model": "F1300 / F1600",
+      "description": "Through-bore valve assembly",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah36001-05-12a-00",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH0000020300",
+      "model": "F1300 / F1600",
+      "description": "Through-bore valve assembly · paired with AH36001-05.12A.00",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah0000020300",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH33001-05.16A",
+      "model": "F1300 / F1600",
+      "description": "Valve spring",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah33001-05-16a",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH00000101",
+      "model": "F1300 / F1600",
+      "description": "Valve spring · paired with AH33001-05.16A",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah00000101",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH36001-05A.05.00",
+      "model": "F1300 / F1600",
+      "description": "Lower valve rod guide",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah36001-05a-05-00",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH130101050500",
+      "model": "F1300 / F1600",
+      "description": "Lower valve rod guide · paired with AH36001-05A.05.00",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah130101050500",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH36001-05.13",
+      "model": "F1300 / F1600",
+      "description": "Valve cover seal",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah36001-05-13",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH1301010510",
+      "model": "F1300 / F1600",
+      "description": "Valve cover seal · paired with AH36001-05.13",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah1301010510",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH36002-05.02",
+      "model": "F1300 / F1600",
+      "description": "Valve cover",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah36002-05-02",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "AH1301020502",
+      "model": "F1300 / F1600",
+      "description": "Valve cover · paired with AH36002-05.02",
+      "url": "/en/products/klapany-burovyh-nasosov/#pn-buy-ah1301020502",
+      "context": "Product selection · F-Series Mud Pump Valves and Seats"
+    },
+    {
+      "number": "NB800G.05.17.06",
+      "model": "3NB-800F",
+      "description": "Mud pump valve seat",
+      "url": "/en/products/klapan-dlya-burovyh-nasosov/#pn-buy-nb800g-05-17-06",
+      "context": "Product selection · 3NB-800F Mud Pump Valve Seat and Valve Assembly"
+    },
+    {
+      "number": "NB800G.05.17.05",
+      "model": "3NB-800F",
+      "description": "Mud pump rubber insert",
+      "url": "/en/products/klapan-dlya-burovyh-nasosov/#pn-buy-nb800g-05-17-05",
+      "context": "Product selection · 3NB-800F Mud Pump Valve Seat and Valve Assembly"
+    },
+    {
+      "number": "NB800G.05.17.00",
+      "model": "3NB-800F",
+      "description": "Mud pump valve assembly",
+      "url": "/en/products/klapan-dlya-burovyh-nasosov/#pn-buy-nb800g-05-17-00",
+      "context": "Product selection · 3NB-800F Mud Pump Valve Seat and Valve Assembly"
+    },
+    {
+      "number": "NB800G.05.16",
+      "model": "3NB-800F",
+      "description": "Mud pump valve spring",
+      "url": "/en/products/klapan-dlya-burovyh-nasosov/#pn-buy-nb800g-05-16",
+      "context": "Product selection · 3NB-800F Mud Pump Valve Seat and Valve Assembly"
+    },
+    {
+      "number": "96033.53.005",
+      "model": "UNBT series",
+      "description": "UNBT-1180 valve assembly",
+      "url": "/en/products/klapan-dlya-burovogo-nasosa/#pn-buy-96033-53-005",
+      "context": "Product selection · UNBT-1180 Mud Pump Valve Assembly"
+    },
+    {
+      "number": "96033.53.009",
+      "model": "UNBT series",
+      "description": "Valve cover",
+      "url": "/en/products/klapan-dlya-burovogo-nasosa/#pn-buy-96033-53-009",
+      "context": "Product selection · UNBT-1180 Mud Pump Valve Assembly"
+    },
+    {
+      "number": "14036.53.108",
+      "model": "UNBT series",
+      "description": "Valve seal",
+      "url": "/en/products/klapan-dlya-burovogo-nasosa/#pn-buy-14036-53-108",
+      "context": "Product selection · UNBT-1180 Mud Pump Valve Assembly"
+    },
+    {
+      "number": "14077.53.005",
+      "model": "UNBT series",
+      "description": "Other UNBT valve entry",
+      "url": "/en/products/klapan-dlya-burovogo-nasosa/#pn-buy-14077-53-005",
+      "context": "Product selection · UNBT-1180 Mud Pump Valve Assembly"
+    },
+    {
+      "number": "14077.53.009",
+      "model": "UNBT series",
+      "description": "Other UNBT cover entry",
+      "url": "/en/products/klapan-dlya-burovogo-nasosa/#pn-buy-14077-53-009",
+      "context": "Product selection · UNBT-1180 Mud Pump Valve Assembly"
+    },
+    {
+      "number": "1200016192",
+      "model": "3NB-1600F",
+      "description": "Bimetal mud pump liner · 130 mm",
+      "url": "/en/products/vtulka-burovogo-nasosa/#pn-buy-1200016192",
+      "context": "Product selection · Mud Pump Liner Specifications for the 3NB-1600F"
+    },
+    {
+      "number": "1200016191",
+      "model": "3NB-1600F",
+      "description": "Bimetal mud pump liner · 140 mm",
+      "url": "/en/products/vtulka-burovogo-nasosa/#pn-buy-1200016191",
+      "context": "Product selection · Mud Pump Liner Specifications for the 3NB-1600F"
+    },
+    {
+      "number": "1200016195",
+      "model": "3NB-1600F",
+      "description": "Bimetal mud pump liner · 150 mm",
+      "url": "/en/products/vtulka-burovogo-nasosa/#pn-buy-1200016195",
+      "context": "Product selection · Mud Pump Liner Specifications for the 3NB-1600F"
+    },
+    {
+      "number": "1200016194",
+      "model": "3NB-1600F",
+      "description": "Bimetal mud pump liner · 160 mm",
+      "url": "/en/products/vtulka-burovogo-nasosa/#pn-buy-1200016194",
+      "context": "Product selection · Mud Pump Liner Specifications for the 3NB-1600F"
+    },
+    {
+      "number": "1200016196",
+      "model": "3NB-1600F",
+      "description": "Bimetal mud pump liner · 170 mm",
+      "url": "/en/products/vtulka-burovogo-nasosa/#pn-buy-1200016196",
+      "context": "Product selection · Mud Pump Liner Specifications for the 3NB-1600F"
+    },
+    {
+      "number": "AH36002-04.00",
+      "model": "F1300 / F1600",
+      "description": "Crosshead body",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah36002-04-00",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH1301020400",
+      "model": "F1300 / F1600",
+      "description": "Crosshead body · paired with AH36002-04.00",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah1301020400",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH36002-04.03",
+      "model": "F1300 / F1600",
+      "description": "Crosshead pin",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah36002-04-03",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH1301020403",
+      "model": "F1300 / F1600",
+      "description": "Crosshead pin · paired with AH36002-04.03",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah1301020403",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH36001-04.02",
+      "model": "F1300 / F1600",
+      "description": "Upper guide plate",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah36001-04-02",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH1301010402",
+      "model": "F1300 / F1600",
+      "description": "Upper guide plate · paired with AH36001-04.02",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah1301010402",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH36001-04.17",
+      "model": "F1300 / F1600",
+      "description": "Lower guide plate",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah36001-04-17",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "AH1301010412",
+      "model": "F1300 / F1600",
+      "description": "Lower guide plate · paired with AH36001-04.17",
+      "url": "/en/products/polzun-burovogo-nasosa/#pn-buy-ah1301010412",
+      "context": "Product selection · F1300 and F1600 Mud Pump Crosshead"
+    },
+    {
+      "number": "P60-27-006",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "High pressure pump plunger · 2¾ in",
+      "url": "/en/products/plunzher-burovogo-nasosa-2/#pn-buy-p60-27-006",
+      "context": "Product selection · High Pressure Pump Plunger for TPB600, TPC600 and TPD600"
+    },
+    {
+      "number": "P60-30-006",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "High pressure pump plunger · 3 in",
+      "url": "/en/products/plunzher-burovogo-nasosa-2/#pn-buy-p60-30-006",
+      "context": "Product selection · High Pressure Pump Plunger for TPB600, TPC600 and TPD600"
+    },
+    {
+      "number": "P60-34-006",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "High pressure pump plunger · 3½ in",
+      "url": "/en/products/plunzher-burovogo-nasosa-2/#pn-buy-p60-34-006",
+      "context": "Product selection · High Pressure Pump Plunger for TPB600, TPC600 and TPD600"
+    },
+    {
+      "number": "P60-40-006",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "High pressure pump plunger · 4 in",
+      "url": "/en/products/plunzher-burovogo-nasosa-2/#pn-buy-p60-40-006",
+      "context": "Product selection · High Pressure Pump Plunger for TPB600, TPC600 and TPD600"
+    },
+    {
+      "number": "P60-44-006",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "High pressure pump plunger · 4½ in",
+      "url": "/en/products/plunzher-burovogo-nasosa-2/#pn-buy-p60-44-006",
+      "context": "Product selection · High Pressure Pump Plunger for TPB600, TPC600 and TPD600"
+    },
+    {
+      "number": "P8T0005275",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "Plunger packing · 2¾ in",
+      "url": "/en/products/uplotnenie-plunzhera/#pn-buy-p8t0005275",
+      "context": "Product selection · Well Service Plunger Packing for 600 Series Pumps"
+    },
+    {
+      "number": "P8T0005300",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "Plunger packing · 3 in",
+      "url": "/en/products/uplotnenie-plunzhera/#pn-buy-p8t0005300",
+      "context": "Product selection · Well Service Plunger Packing for 600 Series Pumps"
+    },
+    {
+      "number": "P8T0005350",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "Plunger packing · 3½ in",
+      "url": "/en/products/uplotnenie-plunzhera/#pn-buy-p8t0005350",
+      "context": "Product selection · Well Service Plunger Packing for 600 Series Pumps"
+    },
+    {
+      "number": "P8T0005400",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "Plunger packing · 4 in",
+      "url": "/en/products/uplotnenie-plunzhera/#pn-buy-p8t0005400",
+      "context": "Product selection · Well Service Plunger Packing for 600 Series Pumps"
+    },
+    {
+      "number": "P8T0005450",
+      "model": "TPB600 / TPC600 / TPD600",
+      "description": "Plunger packing · 4½ in",
+      "url": "/en/products/uplotnenie-plunzhera/#pn-buy-p8t0005450",
+      "context": "Product selection · Well Service Plunger Packing for 600 Series Pumps"
+    },
     {
       "model": "12-P-160",
       "number": "1292243",
@@ -228555,102 +228940,102 @@
       "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-062",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-64-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 63 · drawing 01.01-11",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-062",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-11",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-64-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-062",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-11",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-063",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-65-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 64 · drawing 01.01-12",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-063",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-12",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-65-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-063",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-12",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-064",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-66-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 65 · drawing 01.01-14",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-064",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-14",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-66-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-064",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-14",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-065",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-67-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 66 · drawing 01.01-15",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-065",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-15",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-67-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-065",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-15",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-066",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-68-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 67 · drawing 01.01-16",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-066",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-16",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-68-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-066",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-16",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-067",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-69-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 68 · drawing 01.01-17",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-067",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-17",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-69-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-067",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-17",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "ZQ203-068",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-70-2",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Tong jaw, item 69 · drawing 01.01-18",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-zq203-068",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
-      "model": "Reference table: Power Tong Jaws",
       "number": "01.01-18",
-      "description": "Jaw",
-      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-ref-1-70-3",
-      "context": "Published component-table reference; confirm equipment model and drawing revision before ordering."
+      "model": "ZQ203",
+      "description": "Jaw · ZQ203-068",
+      "url": "/en/products/burovoy-gidravlicheskiy-klyuch-chelyusti/#pn-buy-01-01-18",
+      "context": "Product selection · ZQ203 Power Tong Jaws"
     },
     {
       "model": "Reference table: Power Tong Jaws",

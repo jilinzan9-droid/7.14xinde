@@ -1,0 +1,47 @@
+/* Scoped to the English parts selection tables. */
+.parts-match {
+  --match-blue: #075898;
+  min-width: 0;
+  margin: 28px 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #263e53;
+}
+.parts-match h2 {
+  color: #113856;
+  font-size: clamp(21px, 2vw, 27px);
+  line-height: 1.24;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+.parts-match p {margin: 10px 0 16px;max-width: 78ch}
+.parts-match a,.product-overview-info .parts-shortcut,.product-detail-inquiry [data-reference-inquiry-status] button {
+  color: var(--match-blue,#075898);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+.product-overview-info .parts-shortcut{display:inline-block;margin:3px 0 16px;font-size:15px}
+.parts-match table{width:100%;table-layout:fixed;border-spacing:0;border-collapse:collapse;font-size:15px}
+.parts-match :is(td,th){border:0;border-bottom:1px solid #d9e3eb;padding:10px 14px;text-align:left;line-height:1.45;vertical-align:middle}
+.parts-match thead th{background:#115591;color:white;font-weight:600}
+.parts-match tbody tr:nth-child(even){background:#f4f8fb}
+.parts-match code{font:600 1em/1.35 ui-monospace,Consolas,monospace;color:inherit;background:transparent;padding:0}
+.parts-match td a{display:inline-block;padding:5px 0}
+.parts-match td:target{background:#fff0c8;box-shadow:inset 4px 0 #dc8a17}
+.parts-match nav{display:flex;gap:10px 20px;flex-wrap:wrap;margin:16px 0 0}
+.parts-match nav a{font-size:15px}
+.parts-match, .parts-match td, main[data-reference-inquiry] #product_inquiry_form{scroll-margin-top:158px}
+.product-detail-inquiry [data-reference-inquiry-status]:not([hidden]){background:#edf6fc;color:#123b5b;padding:12px 16px;margin-bottom:16px;line-height:1.5}
+.product-detail-inquiry [data-reference-inquiry-status] button{border:none;background:transparent;cursor:pointer;padding:4px}
+body.en-product-detail-page :is(.parts-match,.product-overview-info) :is(h1,h2,p,a,th,td,code,span){word-break:normal;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .parts-match{margin:22px 0}
+  .parts-match thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .parts-match :is(table,tbody,tr){display:block;width:100%}
+  .parts-match tr{border-top:1px solid #d9e3eb;padding:9px 12px}
+  .parts-match tbody tr :is(th,td){display:flex;align-items:center;gap:12px;justify-content:space-between;width:auto;padding:3px 0;border:0;text-align:right}
+  .parts-match tbody [data-col]::before{content:attr(data-col);text-align:left;font-size:13px;color:#4c657b;flex:0 0 35%;font-weight:400}
+  .parts-match td a{padding:8px 0}
+  .parts-match nav{gap:12px 18px}
+}

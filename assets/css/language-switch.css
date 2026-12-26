@@ -1,0 +1,171 @@
+/* Keep the globe, disclosure, labels and selected row aligned with the Russian WP theme. */
+html[lang] body details.pratt-language {
+  position: relative;
+  z-index: 12;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #14334f;
+  font: 500 15px/1.3 Arial, Tahoma, sans-serif;
+  letter-spacing: normal;
+  text-align: start;
+}
+html[lang] body .pratt-language > summary {
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 11px;
+  border: 1px solid #c9d9e8;
+  border-radius: 6px;
+  color: #105eae;
+  background: #fff;
+  font: 600 14px/1.3 Arial, Tahoma, sans-serif;
+  text-transform: none;
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
+}
+.pratt-language > summary::-webkit-details-marker { display: none; }
+.pratt-language > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.pratt-language[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+html[lang] body .pratt-language:is([open], :hover) > summary {
+  background: #f1f7ff;
+  border-color: #86add3;
+}
+.pratt-language svg {
+  display: block;
+  flex: none;
+}
+.pratt-language .pratt-language-list {
+  position: absolute;
+  inset-block-start: calc(100% + 7px);
+  inset-inline-end: 0;
+  box-sizing: border-box;
+  min-width: 160px;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #dae5ef;
+  background: #fff;
+  box-shadow: 0 9px 26px rgba(15, 42, 72, .17);
+}
+html[lang] body .pratt-language .pratt-language-list > :is(a, span) {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 500 15px/1.3 Arial, Tahoma, sans-serif;
+  text-transform: none;
+  color: #14334f;
+  text-decoration: none;
+  min-height: 42px;
+  border-radius: 5px;
+  padding: 0 12px;
+}
+html[lang] body .pratt-language .pratt-language-list a:is(:hover, :focus-visible) {
+  background: #eef6ff;
+  color: #0b5fb8;
+}
+html[lang] body .pratt-language .pratt-language-list span[aria-current] {
+  font-weight: 600;
+  color: #115eaa;
+  background: #f3f8fe;
+}
+.pratt-language :is(summary, a):focus-visible { outline: 2px solid #126ad7; outline-offset: 2px; }
+.pratt-language .pratt-language-short { display: none; }
+
+/* On phones the language control belongs next to the main menu, also in RTL. */
+@media (max-width: 1120px) {
+  html[lang] body .site-header[data-primary-nav="unified"] .nav-actions {
+    flex-direction: row-reverse;
+    gap: 10px;
+  }
+}
+@media (max-width: 720px) {
+  html[lang] body .site-header[data-primary-nav="unified"] .nav {
+    grid-template-columns: minmax(0,1fr) auto auto;
+    gap: 9px;
+    padding: 10px 12px;
+  }
+  html[lang] body .site-header[data-primary-nav="unified"] .nav-actions {
+    grid-column: 2;
+    grid-row: 1;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    justify-self: end;
+    gap: 9px;
+  }
+  html[lang] body .site-header[data-primary-nav="unified"] .menu-toggle {
+    grid-column: 3;
+    grid-row: 1;
+    min-height: 40px;
+  }
+}
+@media (max-width: 479px) {
+  html[lang] body .site-header[data-primary-nav="unified"] .nav-actions .nav-quick-link {
+    box-sizing: border-box;
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    flex: none;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #fff url("../images/logo/whatsapp-contact.png") center / 100% 100% no-repeat;
+    font-size: 0;
+    box-shadow: none;
+  }
+  html[lang] body .site-header[data-primary-nav="unified"] .brand-logo {
+    max-width: 100%;
+    object-fit: contain;
+  }
+  html[lang] body .site-header[data-primary-nav="unified"] .brand { min-width: 0; max-width: 100%; }
+}
+@media (max-width: 379px) {
+  html[lang] body .site-header[data-primary-nav="unified"] .nav {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  html[lang] body .site-header[data-primary-nav="unified"] .nav-actions {gap:6px}
+  html[lang] body .site-header[data-primary-nav="unified"] .menu-toggle {padding-inline:8px}
+}
+@media (max-width: 359px) {
+  .pratt-language .pratt-language-short { display: inline; }
+  .pratt-language .pratt-language-full { display: none; }
+}
+
+/* Catalogue landing pages have a separate contact bar above the navigation. */
+html[lang] body .header-utility-inner:has(.pratt-language) {
+  position: relative;
+  z-index: 1500;
+  column-gap: 12px;
+  padding-block: 4px;
+}
+html[lang] body .header-utility-inner:has(.pratt-language) .header-utility-email {
+  margin-inline-start: auto;
+}
+@media (max-width: 410px) {
+  html[lang] body .header-utility-inner:has(.pratt-language) {
+    column-gap: 6px;
+    padding-inline: 8px;
+  }
+  .header-utility-inner .pratt-language .pratt-language-short { display: inline; }
+  .header-utility-inner .pratt-language .pratt-language-full { display: none; }
+}
+@media (max-width: 339px) {
+  .header-utility-inner:has(.pratt-language) .header-utility-social { gap: 0; }
+  html[lang] body .header-utility-inner .pratt-language > summary { padding-inline: 7px; }
+}

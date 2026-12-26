@@ -29,6 +29,12 @@
       const codes = cell.querySelectorAll('code');
       if (codes.length > 1) return '';
       const value = clean(cell.getAttribute('data-reference-number') || codes[0]?.textContent || cell.textContent);
+      // These catalogue handle identifiers have no digits. Accept them only
+      // in the designated handle table, with the same code visible to buyers.
+      if (source.pathname === '/en/products/ruchka-tormoza/'
+        && cell.hasAttribute('data-reference-number') && codes.length === 1
+        && clean(codes[0].textContent) === value
+        && (value === 'BK-S-B' || value === 'BK-F-Sdz')) return value;
       return identifier(value);
     };
     const resolve = url => {
